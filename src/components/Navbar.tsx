@@ -1,3 +1,5 @@
+import logoJelu from "../../public/images/logoJelu.png"
+
 const Navbar = () => {
   return (
     <div>
@@ -38,7 +40,7 @@ const Navbar = () => {
           </div>
           <a href="#">
             <img
-              src="../../public/images/logoJelu.png"
+              src={logoJelu}
               alt="logo jelu"
               className="w-36 md:w-40 relative left-10"
             />
